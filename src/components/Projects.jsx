@@ -122,6 +122,13 @@ const Projects = () => {
                       <span className="text-gray-400 font-light">{project.category}</span>
                       <span className="text-gray-500 font-mono text-sm">{project.period}</span>
                     </div>
+                    <div className="mt-6 space-y-3">
+                      {project.points.slice(0, 3).map((point, pointIndex) => (
+                        <p key={pointIndex} className="text-sm leading-relaxed text-gray-400">
+                          {point}
+                        </p>
+                      ))}
+                    </div>
                     <div className="flex flex-wrap gap-2 mt-5">
                       {project.techStack.map((tech, techIndex) => (
                         <span
@@ -132,6 +139,17 @@ const Projects = () => {
                         </span>
                       ))}
                     </div>
+                    {project.link && (
+                      <a
+                        href={project.link}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="mt-6 inline-flex items-center gap-2 text-sm uppercase tracking-[0.2em] text-white/80 hover:text-white transition-colors"
+                      >
+                        {project.cta || 'Open Project'}
+                        <ArrowUpRight size={16} />
+                      </a>
+                    )}
                   </div>
                   {project.link ? (
                     <a

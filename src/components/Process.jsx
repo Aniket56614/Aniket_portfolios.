@@ -11,17 +11,17 @@ const steps = [
   {
     id: "02",
     title: education[1].degree,
-    description: `${education[1].institution} • ${education[1].period}`,
+    description: `${education[1].institution} • ${education[1].period} • ${education[1].details}`,
   },
   {
     id: "03",
     title: education[2].degree,
-    description: `${education[2].institution} • ${education[2].period}`,
+    description: `${education[2].institution} • ${education[2].period} • ${education[2].details}`,
   },
   {
     id: "04",
     title: "Current Focus",
-    description: "Building full-stack projects, improving DSA skills, and strengthening cloud and deployment fundamentals.",
+    description: "Building scalable full-stack products, sharpening real-time systems skills, and shipping production-ready deployments.",
   }
 ];
 
@@ -71,7 +71,7 @@ const Process = () => {
           viewport={{ once: true }}
           className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12"
         >
-          {steps.map((step, index) => (
+          {steps.map((step) => (
             <motion.div
               key={step.id}
               variants={item}

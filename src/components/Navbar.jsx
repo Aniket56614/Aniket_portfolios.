@@ -17,6 +17,7 @@ const Navbar = () => {
 
   const navItems = [
     { name: 'Skills', href: '#skills' },
+    { name: 'Certifications', href: '#services' },
     { name: 'Projects', href: '#projects' },
     { name: 'Education', href: '#process' },
     { name: 'Contact', href: '#contact' },

@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Mail, Github, Linkedin, Phone } from 'lucide-react';
+import { Mail, Github, Globe, Linkedin, Phone } from 'lucide-react';
 import { personalInfo } from '../data';
 
 const Contact = () => {
@@ -55,6 +55,7 @@ const Contact = () => {
                 { icon: Mail, href: `mailto:${personalInfo.email}` },
                 { icon: Github, href: personalInfo.github },
                 { icon: Linkedin, href: personalInfo.linkedin },
+                { icon: Globe, href: personalInfo.website },
                 { icon: Phone, href: `tel:${personalInfo.phone.replace(/[^+\d]/g, '')}` }
               ].map((social, index) => (
                 <motion.a
@@ -116,6 +117,17 @@ const Contact = () => {
                 className="block w-full border-b border-white/10 py-4 text-white text-lg hover:border-white transition-colors break-all"
               >
                 {personalInfo.linkedin}
+              </a>
+            </div>
+            <div className="space-y-2">
+              <label className="text-sm uppercase tracking-wider text-gray-500">Portfolio</label>
+              <a
+                href={personalInfo.website}
+                target="_blank"
+                rel="noreferrer"
+                className="block w-full border-b border-white/10 py-4 text-white text-lg hover:border-white transition-colors break-all"
+              >
+                {personalInfo.website}
               </a>
             </div>
           </motion.div>

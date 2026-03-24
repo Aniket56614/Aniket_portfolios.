@@ -37,6 +37,9 @@ const Footer = () => {
               <a href={personalInfo.github} target="_blank" rel="noreferrer" className="text-white hover:text-gray-300 transition-colors flex items-center gap-2 group">
                 GitHub <ArrowUpRight size={16} className="group-hover:-translate-y-1 group-hover:translate-x-1 transition-transform" />
               </a>
+              <a href={personalInfo.website} target="_blank" rel="noreferrer" className="text-white hover:text-gray-300 transition-colors flex items-center gap-2 group">
+                Portfolio <ArrowUpRight size={16} className="group-hover:-translate-y-1 group-hover:translate-x-1 transition-transform" />
+              </a>
               <a href={`mailto:${personalInfo.email}`} className="text-white hover:text-gray-300 transition-colors flex items-center gap-2 group">
                 Email <ArrowUpRight size={16} className="group-hover:-translate-y-1 group-hover:translate-x-1 transition-transform" />
               </a>
