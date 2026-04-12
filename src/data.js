@@ -1,4 +1,4 @@
-import { Github, Globe, Linkedin, Mail, Phone } from "lucide-react";
+import { FileText, Github, Globe, Linkedin, Mail, Phone } from "lucide-react";
 
 export const personalInfo = {
   name: "Aniket kumar",
@@ -9,6 +9,7 @@ export const personalInfo = {
   linkedin: "https://linkedin.com/in/aniketkumar8709",
   github: "https://github.com/Aniket56614",
   website: "https://aniket-portfolios.vercel.app/",
+  resume: "/Aniket-Kumar-Resume.pdf",
   location: "Samalkha, Panipat, Haryana",
   about:
     "Full-Stack Developer skilled in React.js, Node.js, Express.js, and MongoDB with hands-on experience delivering scalable, production-deployed web applications. Proficient in REST API development, real-time systems with WebRTC and Socket.IO, and JWT-based authentication.",
@@ -27,6 +28,11 @@ export const personalInfo = {
       name: "Portfolio",
       url: "https://aniket-portfolios.vercel.app/",
       icon: Globe,
+    },
+    {
+      name: "Resume",
+      url: "/Aniket-Kumar-Resume.pdf",
+      icon: FileText,
     },
     {
       name: "Email",

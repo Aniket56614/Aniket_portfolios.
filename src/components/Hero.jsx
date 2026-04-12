@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
-import { ArrowDownRight, Globe, Github, Linkedin } from 'lucide-react';
+import { ArrowDownRight, FileText, Globe, Github, Linkedin } from 'lucide-react';
 import profileImg from '../assets/aniket-wedding.jpeg';
 import { personalInfo } from '../data';
 
@@ -146,6 +146,14 @@ const Hero = () => {
               >
                 View Projects
                 <ArrowDownRight className="group-hover:rotate-45 transition-transform duration-300" />
+              </a>
+              <a
+                href={personalInfo.resume}
+                download="Aniket-Kumar-Resume.pdf"
+                className="group flex items-center gap-4 px-8 py-4 border border-white/15 text-white rounded-full font-medium text-lg hover:bg-white/5 transition-all w-fit"
+              >
+                Download Resume
+                <FileText size={20} className="group-hover:-translate-y-0.5 transition-transform duration-300" />
               </a>
               <a
                 href={personalInfo.github}

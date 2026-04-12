@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Mail, Github, Globe, Linkedin, Phone } from 'lucide-react';
+import { Mail, Github, Globe, Linkedin, Phone, FileText } from 'lucide-react';
 import { personalInfo } from '../data';
 
 const Contact = () => {
@@ -41,7 +41,7 @@ const Contact = () => {
               <span className="text-gray-500">directly.</span>
             </h2>
             <p className="text-xl text-gray-400 font-light max-w-md mb-12">
-              Open to internships, developer roles, and collaborative projects. You can reach me by email, phone, LinkedIn, or GitHub.
+              Open to internships, developer roles, and collaborative projects. You can reach me by email, phone, LinkedIn, GitHub, or download my resume directly.
             </p>
             
             <motion.div 
@@ -56,12 +56,14 @@ const Contact = () => {
                 { icon: Github, href: personalInfo.github },
                 { icon: Linkedin, href: personalInfo.linkedin },
                 { icon: Globe, href: personalInfo.website },
+                { icon: FileText, href: personalInfo.resume, download: 'Aniket-Kumar-Resume.pdf' },
                 { icon: Phone, href: `tel:${personalInfo.phone.replace(/[^+\d]/g, '')}` }
               ].map((social, index) => (
                 <motion.a
                   key={index}
                   href={social.href}
                   variants={item}
+                  download={social.download}
                   target={social.href.startsWith('http') ? '_blank' : undefined}
                   rel={social.href.startsWith('http') ? 'noreferrer' : undefined}
                   className="w-12 h-12 rounded-full border border-white/10 flex items-center justify-center text-white hover:bg-white hover:text-black transition-all duration-300"
@@ -117,6 +119,16 @@ const Contact = () => {
                 className="block w-full border-b border-white/10 py-4 text-white text-lg hover:border-white transition-colors break-all"
               >
                 {personalInfo.linkedin}
+              </a>
+            </div>
+            <div className="space-y-2">
+              <label className="text-sm uppercase tracking-wider text-gray-500">Resume</label>
+              <a
+                href={personalInfo.resume}
+                download="Aniket-Kumar-Resume.pdf"
+                className="block w-full border-b border-white/10 py-4 text-white text-lg hover:border-white transition-colors break-all"
+              >
+                Download Aniket Kumar Resume
               </a>
             </div>
             <div className="space-y-2">
